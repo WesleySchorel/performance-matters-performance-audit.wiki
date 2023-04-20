@@ -20,6 +20,8 @@ Desktop Resultaat: https://pagespeed.web.dev/analysis/https-www-ah-nl/pfyetnxqj1
 
 ## Largest Contentful Paint (LCP)
 ### Aanbevelingen
+* Eerste reactietijd van server verkorten
+
 * Beperk niet-gebruikt JavaScript
 * Verwijder bronnen die de weergave blokkeren
 * Beperk niet-gebruikte css
@@ -29,16 +31,16 @@ Desktop Resultaat: https://pagespeed.web.dev/analysis/https-www-ah-nl/pfyetnxqj1
 * LCP-element (grootste weergave met content)
 
 
-
 ## Cumulative Layout Shift (CLS)
 ### Diagnostische gegevens
 * Grote indelingsverschuivingen vermijden 
 * Niet-samengestelde animaties vermijden
 
 
-
 ## First Contentful Paint (FCP)
 ### Aanbevelingen
+* Eerste reactietijd van server verkorten
+
 * Verwijder bronnen die de weergave blokkeren
 * Beperk niet-gebruikte css
 
@@ -46,9 +48,7 @@ Desktop Resultaat: https://pagespeed.web.dev/analysis/https-www-ah-nl/pfyetnxqj1
 * Doorlinken van kritieke verzoeken voorkomen
 
 
-
-
-## Speed Index (SI)"
+## Speed Index (SI)
 ### Aanbevelingen
 
 ### Diagnostische gegevens
@@ -56,6 +56,11 @@ Desktop Resultaat: https://pagespeed.web.dev/analysis/https-www-ah-nl/pfyetnxqj1
 
 ## Total Blocking Time (TBT)
 ### Aanbevelingen
+* Voorkomen dat verouderde JavaScript wordt geleverd aan moderne browsers
 
 ### Diagnostische gegevens
-
+* De impact van code van derden beperken
+* Primaire threadbewerkingen minimaliseren 
+* Vermijd een overmatig grote DOM 
+* Verkort de JavaScript-uitvoeringstijd
+* Lange taken in de primaire thread vermijden 
