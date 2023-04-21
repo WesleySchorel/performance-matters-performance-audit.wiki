@@ -57,6 +57,11 @@ First Contentful Paint (FCP) meet de tijd van het moment dat de pagina begint te
 ## Speed Index (SI)
 Speed Index (SI) wordt gebruikt om te meten hoelang het duurt voordat de gebruiker de content te zien krijgt. De score van de Albert Heijn bij de Speed Index (SI) is 9,1 s, dit betekent dat het 9,1 seconde duurt voordat de gebruiker de gehele content van de website te zien krijgt. 
 
+## Aanbevelingen
+* Minimaliseer het werk van de hoofddraad
+* Verminder de uitvoeringstijd van JavaScript
+* Zorg ervoor dat tekst zichtbaar blijft tijdens het laden van webfonts
+
 ## Total Blocking Time (TBT)
 Total Blocking Time (TBT) meet de totale tijd tussen de First Contentful Paint (FCP) en de Time to Interactive (TTI). Als een taak langer duurt dan 50ms om uitevoeren dan wordt het beschouwt als "geblokkeerd". De score van de Albert Heijn bij de Total Blocking Time (TBT) is 13.650 ms. Dingen die gedaan kunnen worden om dit te verbeteren zijn:
 
