@@ -42,7 +42,7 @@ Cumulative Layout Shift (CLS) meet de bewegingen van alle zichtbare elementen ti
 
 
 ## First Contentful Paint (FCP)
-First Contentful Paint (FCP) meet de tijd van het moment dat de pagina begint te laden tot het moment dat een deel van de inhoud wordt getoond. De score van de Albert Heijn bij de First Contentful Paint (FCP) is 2,7 s, dit betekent dat het 2,6 seconde duurt voordat het eerste deel van de inhoud wordt getoond voor de gebruiker. Dingen die gedaan kunnen worden om dit te verbeteren zijn:
+First Contentful Paint (FCP) meet de tijd van het moment dat de pagina begint te laden tot het moment dat een deel van de inhoud wordt getoond. De score van de Albert Heijn bij de First Contentful Paint (FCP) is 2,7 s, dit betekent dat het 2,7 seconde duurt voordat het eerste deel van de inhoud wordt getoond voor de gebruiker. Dingen die gedaan kunnen worden om dit te verbeteren zijn:
 
 ### Aanbevelingen
 * Eerste reactietijd van server verkorten
